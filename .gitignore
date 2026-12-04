@@ -1,0 +1,95 @@
+# ===== .NET / C# (Backend) =====
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+*.db
+*.sqlite
+
+# ===== Node.js / React / Frontend =====
+node_modules/
+dist/
+build/
+.npm
+.eslintcache
+.vite/
+
+# ===== Python / AI Service =====
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+# Python's lib/ rule must not hide the frontend's source folders (src/lib, src/features/*/lib, ...)
+!frontend/aives-web/src/**/lib/
+!frontend/aives-desktop/lib/
+!frontend/aives-desktop/lib/**
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ===== Environment & Secrets (Bảo mật thông tin cấu hình) =====
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+*.pem
+.neon
+
+# ===== OS Generated Files =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ===== Local temporary checks, previews, and generated artifacts =====
+/tmp/
+
+# ===== Monitoring / Load-test artifacts =====
+# Log k6 console rat lon (vai MB moi luot) -> khong commit.
+monitoring/results/**/k6-console-*.log
+monitoring/results/last-run.log
+# Bang tong hop CSV sinh tu dong -> regenerate bang summarize-nginx-results.py
+monitoring/results/nginx-summary.csv
+# Grafana / Prometheus data volume
+monitoring/grafana-data/
+monitoring/prometheus-data/
+
+# ===== Local runtime logs =====
+backend/Aives.Api/run.log
+backend/Aives.Api/run-https.log
+
+# ===== Local diagram tooling (PlantUML jar, tu download) =====
+ops/tools/
+ops/_docx_text.txt
+ops/_extract_docx.py
+ops/_srs_text.txt
+ops/_apply_skin.py
+ops/_svg2png.py
+docs/architecture/simplified/_check_links.py
+docs/architecture/simplified/_build_simplified_html.py
+docs/architecture/_validate_html.py
