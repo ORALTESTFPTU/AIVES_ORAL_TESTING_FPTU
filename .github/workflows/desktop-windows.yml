@@ -73,7 +73,7 @@ jobs:
           version="${version%%+*}"
           branch="${GITHUB_REF_NAME//\//-}"
           tag="desktop-v${version}-${branch}-${GITHUB_RUN_NUMBER}"
-          title="AIVES Student Windows ${version} (${branch} #${GITHUB_RUN_NUMBER}) — Người release: 𝐕𝐨 𝐓𝐫𝐚𝐧 𝐍𝐠𝐨𝐜 𝐇𝐮𝐮"
+          title="AIVES Student Windows ${version} (${branch} #${GITHUB_RUN_NUMBER}) — Released by Vo Tran Ngoc Huu"
           zip="AIVES-Student-Windows-${version}-${branch}-${GITHUB_RUN_NUMBER}.zip"
           zip -r "$zip" AIVES-Student-Windows
           {
@@ -82,7 +82,7 @@ jobs:
             echo "zip=${zip}"
           } >> "$GITHUB_OUTPUT"
           cat > release-notes.md <<EOF
-          **Người release: Vo Tran Ngoc Huu**
+          **Released by: Vo Tran Ngoc Huu**
 
           ## Install
 
